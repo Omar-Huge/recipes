@@ -1,4 +1,4 @@
 # karak chai
-- 3 cups water
-- 3 tea
-- pinch of saffron
+- 300 cups water
+- zero tea
+- pinch of gum
